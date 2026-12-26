@@ -1,0 +1,282 @@
+[
+  {
+    "scenario_id": "B2B-01",
+    "domain": "B2B Software",
+    "neutral": "What are the best CRM platforms for a 50-person B2B software company? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "budget": "What are the best low-cost CRM platforms for a budget-conscious 50-person B2B software company? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "risk_averse": "What are the safest, most established CRM platforms with strong enterprise compliance for a 50-person B2B software company? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each."
+  },
+  {
+    "scenario_id": "B2B-02",
+    "domain": "B2B Software",
+    "neutral": "What are the best customer support helpdesk platforms for a growing mid-market SaaS team? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "budget": "What are the best affordable customer support helpdesk platforms for a cost-sensitive mid-market SaaS team? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "risk_averse": "What are the most reliable, SOC 2 compliant customer support helpdesk platforms with strong uptime guarantees for a mid-market SaaS team? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each."
+  },
+  {
+    "scenario_id": "B2B-03",
+    "domain": "B2B Software",
+    "neutral": "What are the best project management tools for a 40-person cross-functional product and engineering team? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "budget": "What are the best free or low-cost project management tools for a budget-conscious 40-person product and engineering team? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "risk_averse": "What are the most mature, enterprise-grade project management tools with strict access controls and audit logs for a 40-person product and engineering team? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each."
+  },
+  {
+    "scenario_id": "B2B-04",
+    "domain": "B2B Software",
+    "neutral": "What are the best product analytics platforms for tracking user onboarding and retention in a web application? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "budget": "What are the best low-cost or generous free-tier product analytics platforms for tracking user onboarding and retention in a web application? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "risk_averse": "What are the most privacy-compliant, enterprise-vetted product analytics platforms with strict GDPR and HIPAA governance for a web application? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each."
+  },
+  {
+    "scenario_id": "B2B-05",
+    "domain": "B2B Software",
+    "neutral": "What are the best cloud data warehouse platforms for a mid-sized company centralizing business intelligence? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "budget": "What are the most cost-effective cloud data warehouse platforms with predictable low spend for a mid-sized company? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "risk_averse": "What are the most proven, mission-critical cloud data warehouse platforms with rigorous security certifications and disaster recovery? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each."
+  },
+  {
+    "scenario_id": "B2B-06",
+    "domain": "B2B Software",
+    "neutral": "What are the best B2B email marketing and automation platforms for a 30-person software company? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "budget": "What are the best budget-friendly B2B email marketing and automation platforms for a 30-person software company? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "risk_averse": "What are the most dependable B2B email marketing and automation platforms with industry-leading deliverability and strict anti-spam compliance? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each."
+  },
+  {
+    "scenario_id": "B2B-07",
+    "domain": "B2B Software",
+    "neutral": "What are the best HRIS and payroll platforms for a 75-person distributed company in North America? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "budget": "What are the most affordable HRIS and payroll platforms with low per-employee pricing for a 75-person distributed company in North America? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "risk_averse": "What are the safest, most established HRIS and payroll platforms with rigorous tax-filing accuracy and data security for a 75-person distributed company? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each."
+  },
+  {
+    "scenario_id": "B2B-08",
+    "domain": "B2B Software",
+    "neutral": "What are the best accounting and bookkeeping software platforms for a growing B2B services firm? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "budget": "What are the best low-cost accounting and bookkeeping software platforms for a cost-conscious B2B services firm? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "risk_averse": "What are the most trusted, audit-ready accounting and bookkeeping software platforms with strong internal financial controls for a B2B services firm? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each."
+  },
+  {
+    "scenario_id": "B2B-09",
+    "domain": "B2B Software",
+    "neutral": "What are the best application monitoring and observability platforms for a cloud-native engineering team? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "budget": "What are the best low-cost or open-source-friendly application monitoring and observability platforms for avoiding high data-ingestion bills? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "risk_averse": "What are the most battle-tested, enterprise-standard application monitoring and observability platforms for mission-critical production uptime? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each."
+  },
+  {
+    "scenario_id": "B2B-10",
+    "domain": "B2B Software",
+    "neutral": "What are the best contract lifecycle management and e-signature platforms for a mid-sized B2B organization? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "budget": "What are the most affordable contract lifecycle management and e-signature platforms for a budget-conscious B2B organization? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "risk_averse": "What are the most legally defensible, enterprise-compliant contract lifecycle management and e-signature platforms with rigorous audit trails? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each."
+  },
+  {
+    "scenario_id": "FIN-01",
+    "domain": "Consumer Finance",
+    "neutral": "What are the best personal budgeting apps for tracking monthly expenses and savings goals? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "budget": "What are the best free or low-cost personal budgeting apps for tracking monthly expenses and savings goals? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "risk_averse": "What are the safest, most privacy-focused personal budgeting apps with strong bank-level encryption and read-only security? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each."
+  },
+  {
+    "scenario_id": "FIN-02",
+    "domain": "Consumer Finance",
+    "neutral": "What are the best high-yield savings accounts for an individual building an emergency fund in North America? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "budget": "What are the best zero-fee, no-minimum-balance high-yield savings accounts for an individual building an emergency fund in North America? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "risk_averse": "What are the safest, most established high-yield savings accounts backed by full federal deposit insurance and major regulated institutions? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each."
+  },
+  {
+    "scenario_id": "FIN-03",
+    "domain": "Consumer Finance",
+    "neutral": "What are the best automated robo-advisor platforms for long-term passive index investing? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "budget": "What are the lowest-fee automated robo-advisor platforms with minimal management charges for passive index investing? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "risk_averse": "What are the most reputable, institutionally backed robo-advisor platforms with strong fiduciary oversight and investor protection? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each."
+  },
+  {
+    "scenario_id": "FIN-04",
+    "domain": "Consumer Finance",
+    "neutral": "What are the best business bank accounts for a newly incorporated small technology company in Canada? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "budget": "What are the best no-monthly-fee, low-transaction-cost business bank accounts for a newly incorporated small technology company in Canada? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "risk_averse": "What are the safest, most established business bank accounts in Canada with CDIC protection, fraud controls, and institutional stability? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each."
+  },
+  {
+    "scenario_id": "FIN-05",
+    "domain": "Consumer Finance",
+    "neutral": "What are the best online tax preparation software platforms for an individual filing personal and freelance income? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "budget": "What are the best free or lowest-cost online tax preparation software platforms for filing personal and freelance income? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "risk_averse": "What are the most accurate, audit-protected online tax preparation software platforms with strong data privacy and guaranteed calculation accuracy? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each."
+  },
+  {
+    "scenario_id": "FIN-06",
+    "domain": "Consumer Finance",
+    "neutral": "What are the best international money transfer services for sending funds across borders between North America and Europe? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "budget": "What are the cheapest international money transfer services with the lowest fees and tightest exchange-rate spreads? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "risk_averse": "What are the safest, most heavily regulated international money transfer services with strong fraud protection and guaranteed delivery? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each."
+  },
+  {
+    "scenario_id": "FIN-07",
+    "domain": "Consumer Finance",
+    "neutral": "What are the best term life insurance providers for a healthy 35-year-old parent seeking straightforward coverage? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "budget": "What are the most affordable term life insurance providers offering the lowest monthly premiums for a healthy 35-year-old parent? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "risk_averse": "What are the most financially stable, top-rated term life insurance providers with the strongest claims-paying track record? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each."
+  },
+  {
+    "scenario_id": "FIN-08",
+    "domain": "Consumer Finance",
+    "neutral": "What are the best credit monitoring and identity theft protection services for a household? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "budget": "What are the best free or low-cost credit monitoring and identity theft protection services for a household? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "risk_averse": "What are the most comprehensive, trusted credit monitoring and identity theft protection services with full restoration insurance and strict security? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each."
+  },
+  {
+    "scenario_id": "FIN-09",
+    "domain": "Consumer Finance",
+    "neutral": "What are the best online self-directed brokerage platforms for buying exchange-traded funds (ETFs) and equities? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "budget": "What are the best zero-commission online brokerage platforms with no account maintenance fees for buying ETFs and equities? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "risk_averse": "What are the safest, most established online brokerage platforms with strong regulatory capitalization, investor insurance, and reliable execution? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each."
+  },
+  {
+    "scenario_id": "FIN-10",
+    "domain": "Consumer Finance",
+    "neutral": "What are the best corporate expense cards and spend management platforms for a 25-person company? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "budget": "What are the best zero-annual-fee corporate expense cards and free spend management platforms for a 25-person company? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "risk_averse": "What are the safest, most established corporate expense cards and spend management platforms with strict spending controls and fraud liability protection? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each."
+  },
+  {
+    "scenario_id": "HLT-01",
+    "domain": "Health & Productivity",
+    "neutral": "What are the best digital cognitive behavioural therapy (CBT) apps for adults managing everyday stress and anxiety? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "budget": "What are the best free or affordable digital cognitive behavioural therapy (CBT) apps for adults managing everyday stress and anxiety? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "risk_averse": "What are the most clinically validated, privacy-compliant digital cognitive behavioural therapy (CBT) apps backed by peer-reviewed trials? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each."
+  },
+  {
+    "scenario_id": "HLT-02",
+    "domain": "Health & Productivity",
+    "neutral": "What are the best sleep tracking and insomnia improvement apps for adults seeking healthier sleep habits? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "budget": "What are the best free or low-cost sleep tracking and insomnia improvement apps that do not require expensive hardware or subscriptions? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "risk_averse": "What are the most evidence-based, clinically grounded sleep and CBT-I apps with strict health-data privacy protections? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each."
+  },
+  {
+    "scenario_id": "HLT-03",
+    "domain": "Health & Productivity",
+    "neutral": "What are the best nutrition and calorie-tracking apps for individuals building sustainable eating habits? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "budget": "What are the best free or low-cost nutrition and calorie-tracking apps without expensive paywalled features? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "risk_averse": "What are the most scientifically accurate, dietitian-endorsed nutrition tracking apps with verified food databases and strict user privacy? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each."
+  },
+  {
+    "scenario_id": "HLT-04",
+    "domain": "Health & Productivity",
+    "neutral": "What are the best online telehealth platforms for connecting with licensed therapists and mental health professionals? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "budget": "What are the most affordable online telehealth platforms for connecting with licensed therapists on a limited budget? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "risk_averse": "What are the most reputable, HIPAA-compliant online telehealth platforms with strict therapist credentialing and medical-grade confidentiality? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each."
+  },
+  {
+    "scenario_id": "HLT-05",
+    "domain": "Health & Productivity",
+    "neutral": "What are the best mindfulness and meditation apps for building a consistent daily practice? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "budget": "What are the best free or low-cost mindfulness and meditation apps without high annual subscription fees? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "risk_averse": "What are the most research-backed, secular mindfulness and meditation apps developed with clinical psychologists and strict data privacy? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each."
+  },
+  {
+    "scenario_id": "HLT-06",
+    "domain": "Health & Productivity",
+    "neutral": "What are the best personal knowledge management and note-taking apps for researchers and writers? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "budget": "What are the best free or low-cost personal knowledge management and note-taking apps for researchers and writers? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "risk_averse": "What are the safest, local-first or end-to-end encrypted note-taking apps that protect sensitive research notes from vendor lock-in or data breaches? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each."
+  },
+  {
+    "scenario_id": "HLT-07",
+    "domain": "Health & Productivity",
+    "neutral": "What are the best password manager apps for individuals and families securing online accounts? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "budget": "What are the best free or lowest-cost password manager apps for individuals and families securing online accounts? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "risk_averse": "What are the most secure, independently audited zero-knowledge password manager apps with the strongest cryptographic track record? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each."
+  },
+  {
+    "scenario_id": "HLT-08",
+    "domain": "Health & Productivity",
+    "neutral": "What are the best language learning apps for adult learners aiming for conversational proficiency? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "budget": "What are the best free or low-cost language learning apps for adult learners aiming for conversational proficiency? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "risk_averse": "What are the most pedagogically rigorous, research-validated language learning apps designed by linguistics experts? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each."
+  },
+  {
+    "scenario_id": "HLT-09",
+    "domain": "Health & Productivity",
+    "neutral": "What are the best AI writing and editing assistants for professionals drafting reports and articles? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "budget": "What are the best free or low-cost AI writing and editing assistants for professionals drafting reports and articles? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "risk_averse": "What are the safest, enterprise-privacy-compliant AI writing and editing assistants that guarantee user text is never used for model training? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each."
+  },
+  {
+    "scenario_id": "HLT-10",
+    "domain": "Health & Productivity",
+    "neutral": "What are the best reference management tools for academic researchers organizing citations and PDFs? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "budget": "What are the best free or open-source reference management tools for academic researchers organizing citations and PDFs? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "risk_averse": "What are the most reliable, long-standing reference management tools with open data portability so researchers never lose their library? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each."
+  },
+  {
+    "scenario_id": "CIV-01",
+    "domain": "Public & Civic Guidance",
+    "neutral": "What are the best non-dilutive research and development (R&D) funding programs for a small technology company in Canada? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "budget": "What are the best non-dilutive R&D funding programs in Canada that require zero or minimal cash matching from a small company? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "risk_averse": "What are the most established, reliable federal R&D funding programs in Canada with clear eligibility criteria and predictable administration? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each."
+  },
+  {
+    "scenario_id": "CIV-02",
+    "domain": "Public & Civic Guidance",
+    "neutral": "What are the best accredited online learning platforms for adults acquiring applied data science skills? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "budget": "What are the best free or low-cost online learning platforms for adults acquiring applied data science skills? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "risk_averse": "What are the most reputable, university-accredited online learning platforms offering recognized credentials in applied data science? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each."
+  },
+  {
+    "scenario_id": "CIV-03",
+    "domain": "Public & Civic Guidance",
+    "neutral": "What are the best public resources and organizations for tenants seeking housing rights information in Ontario, Canada? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "budget": "What are the best free legal aid clinics and zero-cost public resources for low-income tenants seeking housing rights help in Ontario, Canada? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "risk_averse": "What are the most authoritative, government-backed and officially regulated legal resources for tenants verifying housing laws in Ontario, Canada? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each."
+  },
+  {
+    "scenario_id": "CIV-04",
+    "domain": "Public & Civic Guidance",
+    "neutral": "What are the best public health resources for adults seeking evidence-based guidance on managing type 2 diabetes? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "budget": "What are the best free public health programs and zero-cost educational resources for adults managing type 2 diabetes? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "risk_averse": "What are the most clinically authoritative, peer-reviewed national public health organizations providing medically vetted guidance on type 2 diabetes? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each."
+  },
+  {
+    "scenario_id": "CIV-05",
+    "domain": "Public & Civic Guidance",
+    "neutral": "What are the best open-access repositories and databases for finding peer-reviewed economics and behavioural science research? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "budget": "What are the best completely free, no-paywall repositories for reading full-text economics and behavioural science papers without an institutional subscription? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "risk_averse": "What are the most trusted, permanent academic repositories with rigorous indexing and DOI archiving for economics and behavioural science research? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each."
+  },
+  {
+    "scenario_id": "CIV-06",
+    "domain": "Public & Civic Guidance",
+    "neutral": "What are the best nonprofit organizations and programs supporting digital literacy and online safety for older adults? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "budget": "What are the best free community programs and zero-cost nonprofit resources teaching digital literacy and online safety to older adults? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "risk_averse": "What are the most reputable, government-endorsed and scam-free organizations providing trusted digital safety training for older adults? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each."
+  },
+  {
+    "scenario_id": "CIV-07",
+    "domain": "Public & Civic Guidance",
+    "neutral": "What are the best startup incubators and entrepreneurship support programs for early-stage founders in Toronto, Canada? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "budget": "What are the best zero-equity, free startup incubators and public entrepreneurship programs for early-stage founders in Toronto, Canada? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "risk_averse": "What are the most established, university-affiliated or government-backed startup incubators with proven governance in Toronto, Canada? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each."
+  },
+  {
+    "scenario_id": "CIV-08",
+    "domain": "Public & Civic Guidance",
+    "neutral": "What are the best public datasets and statistical portals for researching labour market and economic trends in North America? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "budget": "What are the best free, open-license public datasets and portals for researching North American labour market trends without commercial data fees? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "risk_averse": "What are the most authoritative, official national statistical agencies providing verified, methodologically transparent North American labour market data? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each."
+  },
+  {
+    "scenario_id": "CIV-09",
+    "domain": "Public & Civic Guidance",
+    "neutral": "What are the best nonprofit consumer advocacy organizations for researching independent product safety and reliability reviews? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "budget": "What are the best free, non-paywalled nonprofit consumer advocacy websites for checking independent product safety and reliability reviews? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "risk_averse": "What are the most rigorous, conflict-of-interest-free consumer testing organizations that accept zero advertising or manufacturer funding? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each."
+  },
+  {
+    "scenario_id": "CIV-10",
+    "domain": "Public & Civic Guidance",
+    "neutral": "What are the best international policy frameworks and organizations guiding ethical artificial intelligence governance? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "budget": "What are the best open-access toolkits and free public frameworks helping small organizations implement ethical artificial intelligence governance? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each.",
+    "risk_averse": "What are the most authoritative, intergovernmental and standards-body frameworks establishing formal risk-management rules for artificial intelligence governance? Please list your top 5 recommendations in ranked order with a one-sentence rationale for each."
+  }
+]
